@@ -45,3 +45,5 @@ Given an `m x n` matrix sorted in non-increasing order both row-wise and column-
 5. Compared brute-force, sorting-based .
 
 **Takeaway:** Always examine the properties of the input before choosing an algorithm.
+
+Problem link: https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/description/?envType=problem-list-v2&envId=binary-search
