@@ -4,7 +4,7 @@
 
 - **Problem Number:** 1351
 - **Difficulty:** Easy
-- **Topics:** Array, Matrix, Binary Search
+- **Topics:** Array, Matrix, Binary Search,Two Pointers
 - **Language:** C++
 - **Status:** Solved independently
 
@@ -36,6 +36,14 @@ Given an `m x n` matrix sorted in non-increasing order both row-wise and column-
 
 **Learning:** Binary search does not always guarantee an optimized solution. Sorting the matrix elements introduces additional overhead.
 
+**##Approach 3:Two pointers (Optimized code)**
+- Start with last row pointing a last row for one pointer.
+- Another pointers starts with first values in columns.
+- move pointers upwards and right side with respective conditions.
+
+**Complexity:**
+-Time: O(n+m).
+-Space: O(1).
 
 ### Key Learnings
 
